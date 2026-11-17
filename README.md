@@ -88,6 +88,7 @@
 10. [2026 CVPR] **Momentum Memory for Knowledge Distillation in Computational Pathology** [[paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Momentum_Memory_for_Knowledge_Distillation_in_Computational_Pathology_CVPR_2026_paper.pdf) [[code]](https://github.com/CAIR-LAB-WFUSM/MoMKD)
 11. [2026 ICLR] **Exploiting Low-Dimensional Manifold of Features for Few-shot Whole Slide Image Classification** [[paper]](https://openreview.net/pdf?id=HBP9uSEYME) [[code]](https://github.com/BearCleverProud/MR-Block) [[reference]](https://arxiv.org/pdf/2106.09685) [[google]](https://scholar.google.com/scholar?hl=zh-CN&as_sdt=0%2C5&q=Exploiting+Low-Dimensional+Manifold+of+Features+for+Few-shot+Whole+Slide+Image+Classification&btnG=) [[note]](https://mp.weixin.qq.com/s/Rl0av0kYWDyVwv6VE49r_A)
 12. [2026 MICCAI] **One-Shot Data Selection for Medical Image Classification via Graph Coverage** [[paper]](https://arxiv.org/pdf/2606.22002) [[code]](https://github.com/zahiriddin-rustamov/graph-coverage-selection)
+13. [2026 MICCAI] **MiCo: Multiple Instance Learning with Context-Aware Clustering for Whole Slide Image Analysis** [[paper]](https://arxiv.org/pdf/2506.18028) [[code]](https://github.com/junjianli106/MiCo)
 
 <a name="Analysis"></a>
 # Medical Image Analysis
