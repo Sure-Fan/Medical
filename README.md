@@ -140,7 +140,7 @@
 5. [2025 arXiv] **MedDINOv3: How to adapt vision foundation models for medical image segmentation?** [[paper]](https://arxiv.org/pdf/2509.02379) [[code]](https://github.com/ricklisz/MedDINOv3) [[google]](https://scholar.google.com/scholar?hl=zh-CN&as_sdt=0%2C37&q=MedDINOv3%3A+How+to+adapt+vision+foundation+models+for+medical+image+segmentation%3F&btnG=)
 6. [2026 CVPR] **LEMON: A Large Endoscopic MONocular Dataset and Foundation Model for Perception in Surgical Settings** [[paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Che_LEMON_A_Large_Endoscopic_MONocular_Dataset_and_Foundation_Model_for_CVPR_2026_paper.pdf) [[code]](https://github.com/visurg-ai/LEMON)
 7. [2026 CVPR] **SurgMotion: A Video-Native Foundation Model for Universal Understanding of Surgical Videos** [[paper]](https://arxiv.org/pdf/2602.05638) [[code]](https://github.com/CAIR-HKISI/SurgMotion)
-8. [2026 NIPS] **Scaling Multi-Teacher Distillation for Digital Pathology** [[paper]](https://arxiv.org/pdf/2610.12574) [[code]](https://github.com/prism-oncology/omni)
+8. [2026 NIPS] **OMNI: Scaling Multi-Teacher Distillation for Digital Pathology** [[paper]](https://arxiv.org/pdf/2610.12574) [[code]](https://github.com/prism-oncology/omni)
 9. [2026 Nature Biomedical Engineering] **An explainable biomedical foundation model via large-scale concept-enhanced vision–language pretraining** [[paper]](https://arxiv.org/pdf/2501.15579)
 10. [Nature Computational Science] **Segment anything in pathology images with natural language** [[paper]](https://arxiv.org/pdf/2506.20988)
 
