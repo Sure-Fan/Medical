@@ -94,6 +94,7 @@
 15. [2026 MICCAI] **One-Shot Data Selection for Medical Image Classification via Graph Coverage** [[paper]](https://arxiv.org/pdf/2606.22002) [[code]](https://github.com/zahiriddin-rustamov/graph-coverage-selection)
 16. [2026 MICCAI] **MiCo: Multiple Instance Learning with Context-Aware Clustering for Whole Slide Image Analysis** [[paper]](https://arxiv.org/pdf/2506.18028) [[code]](https://github.com/junjianli106/MiCo)
 17. [2026 MICCAI] **OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification** [[paper]](https://arxiv.org/pdf/2606.19838) [[code]](https://github.com/labhai/OTCHA)
+18. [2026 BIBM] **ROAM: Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification** [[paper]](https://arxiv.org/pdf/2612.18876) [[code]](https://github.com/xintian-99/ROAM)
 
 <a name="Analysis"></a>
 # Medical Image Analysis
