@@ -95,6 +95,7 @@
 16. [2026 MICCAI] **MiCo: Multiple Instance Learning with Context-Aware Clustering for Whole Slide Image Analysis** [[paper]](https://arxiv.org/pdf/2506.18028) [[code]](https://github.com/junjianli106/MiCo)
 17. [2026 MICCAI] **OTCHA: Optimal Transport-driven Confidence-aware Latent Hub Alignment for Multi-View Medical Image Classification** [[paper]](https://arxiv.org/pdf/2606.19838) [[code]](https://github.com/labhai/OTCHA)
 18. [2026 BIBM] **ROAM: Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification** [[paper]](https://arxiv.org/pdf/2612.18876) [[code]](https://github.com/xintian-99/ROAM)
+19. [2026 TBME] **A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification** [[paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11861500) [[code]](https://github.com/mdausort/Cytology_Benchmark)
 
 <a name="Analysis"></a>
 # Medical Image Analysis
@@ -135,7 +136,6 @@
 6. [2026 CVPR] **SHands: A Multi-View Dataset and Benchmark for Surgical Hand- Gesture and Error Recognition Toward Medical Training** [[paper]](https://arxiv.org/pdf/2603.26400) [[code]](https://lm-collab.github.io/Shands-project-page/)
 7. [2026 CVPR] **Benchmarking Endoscopic Surgical Image Restoration and Beyond** [[paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Pei_Benchmarking_Endoscopic_Surgical_Image_Restoration_and_Beyond_CVPR_2026_paper.pdf) [[code]](https://github.com/PJLallen/Surgical-Image-Restoration)
 8. [2026 CVPR] **Surgxbench: Explainable vision-language model benchmark for surgery** [[paper]](https://openaccess.thecvf.com/content/WACV2026/papers/Cheng_SurgXBench_Explainable_Vision-Language_Model_Benchmark_for_Surgery_WACV_2026_paper.pdf ) [[code]](https://github.com/jiajun344/SurgXBench-Explainable-Vision-Language-Model-Benchmark-for-Surgery)
-9. [2026 TBME] **A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification** [[paper]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11861500) [[code]](https://github.com/mdausort/Cytology_Benchmark)
 
 <a name="VFM"></a>
 # Medical VFM
