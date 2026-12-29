@@ -156,6 +156,7 @@
 2. [2023 Nature medicine] **PLIP: A visual–language foundation model for pathology image analysis using medical Twitter** [[paper]](https://www.nature.com/articles/s41591-023-02504-3) [[code]](https://github.com/PathologyFoundation/plip) [[google]](https://scholar.google.com/scholar?hl=zh-CN&as_sdt=0%2C5&q=visual%E2%80%93language+foundation+model+for+pathology+image+analysis+using&btnG=)
 3. [2024 Nature medicine] **Conch: A visual-language foundation model for computational pathology** [[paper]](https://github.com/mahmoodlab/CONCH) [[code]](https://github.com/mahmoodlab/CONCH) [[google]](https://scholar.google.com/scholar?hl=zh-CN&as_sdt=0%2C5&q=A+visual-language+foundation+model+for+computational+pathology&btnG=)
 4. [2026 arXiv] **CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning** [[paper]](https://arxiv.org/pdf/2604.03231) [[code]](https://github.com/mbzuai-oryx/CoME-VL)
+5. [2026 arXiv] **Multimodal prototype alignment for semi-supervised pathology image segmentation** [[paper]](https://www.sciencedirect.com/science/article/pii/S1746809426020720)
 
 <a name="Data"></a>
 # Histopathology Data
